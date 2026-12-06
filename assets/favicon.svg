@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFD75E"/><stop offset="1" stop-color="#F5B70F"/></linearGradient>
+    <linearGradient id="b" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFF3CE"/><stop offset="1" stop-color="#FFE49B"/></linearGradient>
+  </defs>
+  <rect width="120" height="120" rx="26" fill="#0f8a76"/>
+  <g transform="translate(6,4) scale(0.9)">
+    <ellipse cx="60" cy="76" rx="30" ry="27" fill="url(#g)"/>
+    <ellipse cx="60" cy="82" rx="19" ry="16" fill="url(#b)"/>
+    <path d="M31 66c-7 4-9 12-6 19 4-3 8-4 12-3z" fill="#EFAF22"/>
+    <path d="M89 66c7 4 9 12 6 19-4-3-8-4-12-3z" fill="#EFAF22"/>
+    <circle cx="60" cy="44" r="26" fill="url(#g)"/>
+    <circle cx="50" cy="42" r="4.6" fill="#2A1B0E"/><circle cx="70" cy="42" r="4.6" fill="#2A1B0E"/>
+    <path d="M60 47l6.5 5.2L60 57.6l-6.5-5.4z" fill="#FF8A3D"/>
+    <path d="M36 63c7 4 41 4 48 0 1 5-2 8-5 8-9 3-29 3-38 0-3-1-6-3-5-8z" fill="#0F8A76"/>
+  </g>
+</svg>
